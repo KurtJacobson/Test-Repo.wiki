@@ -1,1 +1,1 @@
-This is a custom side bar, I don't know what this will do, but I am about to fine out.
+This is a custom sidebar, I don't know what this will do, but I am about to find out.
